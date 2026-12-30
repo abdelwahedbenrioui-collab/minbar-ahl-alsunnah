@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منبر أهل السنة والجماعة | إشراف هاشم عبد الواحد</title>
+  <meta name="description" content="منبر أهل السنة والجماعة - موقع علمي دعوي لنشر العلم الشرعي الصحيح وفق الكتاب والسنة بفهم سلف الأمة، بإشراف هاشم عبد الواحد." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="bismillah">﴿ قُلْ هَٰذِهِ سَبِيلِي أَدْعُو إِلَى اللَّهِ ۚ عَلَىٰ بَصِيرَةٍ أَنَا وَمَنِ اتَّبَعَنِي ﴾</div>
+      <div class="top-actions">
+        <span class="supervisor-pill" id="supervisorBadge" title="إشراف الموقع">إشراف: هاشم عبد الواحد</span>
+        <button id="adminPanelBtn" class="admin-btn hidden" type="button" title="لوحة تحكم المشرف في الموقع">
+          <span>⚙</span> تحكم المشرف
+        </button>
+        <div class="color-switcher" id="colorPalettePicker" role="group" aria-label="تغيير لون الموقع">
+          <button class="color-swatch active" data-theme="royal-blue" type="button" title="الأزرق الملكي" aria-label="الأزرق الملكي" style="--swatch: #143258"></button>
+          <button class="color-swatch" data-theme="emerald" type="button" title="الأخضر الزمردي" aria-label="الأخضر الزمردي" style="--swatch: #0f3d2e"></button>
+          <button class="color-swatch" data-theme="burgundy" type="button" title="العنابي التراثي" aria-label="العنابي التراثي" style="--swatch: #5b1b29"></button>
+          <button class="color-swatch" data-theme="teal" type="button" title="الفيروزي العميق" aria-label="الفيروزي العميق" style="--swatch: #0f4c5c"></button>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي / النهاري">
+          <span class="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44" fill="none">
+            <polygon points="32,4 40,20 58,20 44,32 50,50 32,40 14,50 20,32 6,20 24,20" stroke="currentColor" stroke-width="2.2" fill="rgba(197,155,67,0.14)"/>
+            <circle cx="32" cy="30" r="8" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <strong>منبر أهل السنة والجماعة</strong>
+          <span>إشراف: هاشم عبد الواحد</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#supervisor">كلمة المشرف</a></li>
+          <li><a href="#lessons">الدروس والخطب</a></li>
+          <li><a href="#articles">المقالات والبحوث</a></li>
+          <li><a href="#fatwas">الفتاوى</a></li>
+          <li><a href="#library">المكتبة</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-search">
+        <input type="search" id="globalSearch" placeholder="ابحث في الدروس والمقالات..." aria-label="بحث في الموقع" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">منصة علمية دعوية منهجية</div>
+          <h1>منبر أهل السنة والجماعة</h1>
+          <p class="hero-supervisor">بإشراف: <strong>هاشم عبد الواحد</strong></p>
+          <p class="hero-desc">
+            منبرٌ علميٌّ يُعنى بنشر العقيدة الصحيحة، والفقه الميسّر، والسيرة النبوية العطرة، وتزكية النفوس على هدي الكتاب والسنة بفهم سلف الأمة الصالح، بعيداً عن الغلو والجفاء.
+          </p>
+          <div class="hero-cta">
+            <a href="#lessons" class="btn btn-primary">استمع للدروس والخطب</a>
+            <a href="#ask-question" class="btn btn-outline">اطرح سؤالاً شرعياً</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>+120</strong>
+              <span>درساً وخطبةً صوتية</span>
+            </div>
+            <div class="stat-item">
+              <strong>+85</strong>
+              <span>مقالاً وبحثاً علمياً</span>
+            </div>
+            <div class="stat-item">
+              <strong id="booksCountStat">13</strong>
+              <span>كتاباً ومؤلفاً علمياً</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daily Hadith / Pearl Card -->
+        <aside class="pearl-card" aria-label="درر من السنة النبوية">
+          <div class="pearl-header">
+            <span class="pearl-tag">من مشكاة النبوة</span>
+            <button id="nextHadithBtn" class="pearl-refresh" type="button" title="حديث آخر">حديث آخر ↻</button>
+          </div>
+          <blockquote id="hadithText" class="pearl-quote">
+            «مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ»
+          </blockquote>
+          <p id="hadithSource" class="pearl-source">رواه مسلم</p>
+          <div class="pearl-divider"></div>
+          <p id="hadithBenefit" class="pearl-benefit">
+            <strong>فائدة:</strong> طلب العلم الشرعي من أعظم القربات التي ترفع الدرجات وتنير البصيرة في الدنيا والآخرة.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Supervisor Word Section -->
+    <section class="section supervisor-section" id="supervisor">
+      <div class="container">
+        <div class="supervisor-card">
+          <div class="supervisor-avatar" aria-hidden="true">
+            <div class="avatar-ring">
+              <span>هـ ع</span>
+            </div>
+          </div>
+          <div class="supervisor-body">
+            <span class="section-eyebrow">كلمة المشرف العام</span>
+            <h2>أهلاً بكم في منبر أهل السنة والجماعة</h2>
+            <p class="supervisor-name">بقلم المشرف: <strong>هاشم عبد الواحد</strong></p>
+            <p>
+              الحمد لله رب العالمين، والصلاة والسلام على أشرف الأنبياء والمرسلين نبينا محمد وعلى آله وصحبه أجمعين. أما بعد؛ فإنّ تأسيس هذا المنبر المبارك يأتي استجابةً لحاجة المسلمين إلى مصدرٍ علميٍّ موثوق يجمع بين أصالة المنهج، ووضوح العبارة، والرفق في الدعوة إلى الله تعالى.
+            </p>
+            <p>
+              نسعى في <strong>منبر أهل السنة والجماعة</strong> إلى تقريب علوم الشريعة لطلاب العلم وعامة المسلمين، عبر دروسٍ مؤصلة، ومقالاتٍ محررة، وإجاباتٍ واضحة على ما يواجه المسلم في حياته اليومية، سائلين المولى عز وجل الإخلاص والقبول والتوفيق.
+            </p>
+            <div class="pillars-row">
+              <div class="pillar"><span>✦</span> الكتاب والسنة بفهم السلف</div>
+              <div class="pillar"><span>✦</span> الوسطية والاعتدال</div>
+              <div class="pillar"><span>✦</span> الوضوح والتأصيل العلمي</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audio Lessons & Sermons -->
+    <section class="section lessons-section" id="lessons">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">الصوتيات والمرئيات</span>
+            <h2>أحدث الدروس والخطب</h2>
+          </div>
+          <div class="filter-pills" id="lessonFilters" role="tablist" aria-label="تصنيف الدروس">
+            <button class="pill active" data-category="all" type="button">الكل</button>
+            <button class="pill" data-category="aqeedah" type="button">العقيدة</button>
+            <button class="pill" data-category="fiqh" type="button">الفقه</button>
+            <button class="pill" data-category="khutbah" type="button">خطب الجمعة</button>
+            <button class="pill" data-category="tazkiyah" type="button">التزكية والأخلاق</button>
+          </div>
+        </div>
+
+        <div class="lessons-grid" id="lessonsGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Articles & Research -->
+    <section class="section articles-section" id="articles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">المقروءات العلمية</span>
+            <h2>المقالات والبحوث المحررة</h2>
+          </div>
+          <div class="filter-pills" id="articleFilters" role="tablist" aria-label="تصنيف المقالات">
+            <button class="pill active" data-category="all" type="button">الكل</button>
+            <button class="pill" data-category="manhaj" type="button">المنهج</button>
+            <button class="pill" data-category="seerah" type="button">السيرة</button>
+            <button class="pill" data-category="family" type="button">الأسرة والمجتمع</button>
+          </div>
+        </div>
+
+        <div class="articles-grid" id="articlesGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Fatwas & Q&A -->
+    <section class="section fatwas-section" id="fatwas">
+      <div class="container fatwas-layout">
+        <div class="fatwas-list-col">
+          <span class="section-eyebrow">ركن الفتاوى</span>
+          <h2>أسئلة وأجوبة شرعية</h2>
+          <p class="section-subtitle">إجابات مختصرة ومؤصلة على أبرز الأسئلة الفقهية والتربوية المعاصرة.</p>
+          <div class="accordion" id="fatwaAccordion">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+
+        <div class="ask-box" id="ask-question">
+          <h3>أرسل سؤالك للمنبر</h3>
+          <p>سيتم عرض الأسئلة الواردة على المشرف العلمي والإجابة عنها تباعاً بإذن الله.</p>
+          <form id="questionForm" class="styled-form">
+            <div class="form-group">
+              <label for="qName">الاسم (أو الكنية)</label>
+              <input type="text" id="qName" required placeholder="مثال: أبو عبد الله" />
+            </div>
+            <div class="form-group">
+              <label for="qCategory">التصنيف</label>
+              <select id="qCategory">
+                <option value="العقيدة">العقيدة</option>
+                <option value="العبادات">العبادات</option>
+                <option value="المعاملات">المعاملات</option>
+                <option value="الأسرة">الأسرة والتربية</option>
+                <option value="أخرى">أخرى</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="qText">نص السؤال</label>
+              <textarea id="qText" rows="4" required placeholder="اكتب سؤالك بوضوح..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">إرسال السؤال</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Library -->
+    <section class="section library-section" id="library">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">المكتبة العلمية</span>
+            <h2>مؤلفات وكتب المشرف: هاشم عبد الواحد</h2>
+          </div>
+          <div class="filter-pills" id="libraryFilters" role="tablist" aria-label="تصنيف الكتب">
+            <button class="pill active" id="allBooksPill" data-category="all" type="button">الكل (13)</button>
+            <button class="pill" data-category="aqeedah" type="button">العقيدة والمنهج</button>
+            <button class="pill" data-category="fiqh" type="button">الفقه والأصول</button>
+            <button class="pill" data-category="refutation" type="button">الردود والفكر</button>
+            <button class="pill" data-category="history" type="button">التاريخ والحضارة</button>
+          </div>
+        </div>
+        <div class="library-grid" id="libraryGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Newsletter -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">التواصل والاقتراحات</span>
+          <h2>تواصل مع إدارة المنبر</h2>
+          <p>
+            نرحب بمقترحاتكم العلمية، وطلبات الدروس، والتعاون الدعوي في خدمة كتاب الله وسنة رسوله ﷺ تحت إشراف <strong>هاشم عبد الواحد</strong>.
+          </p>
+          <ul class="contact-details">
+            <li><strong>الإشراف العام:</strong> هاشم عبد الواحد</li>
+            <li><strong>البريد الإلكتروني:</strong> info@minbar-alsunnah.org</li>
+            <li><strong>أوقات البث المباشر:</strong> كل خميس بعد صلاة العشاء</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="styled-form contact-form-card">
+          <h3>رسالة سريعة</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cName">الاسم الكامل</label>
+              <input type="text" id="cName" required placeholder="أدخل اسمك" />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">البريد الإلكتروني</label>
+              <input type="email" id="cEmail" required placeholder="name@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cMessage">الرسالة</label>
+            <textarea id="cMessage" rows="3" required placeholder="اكتب رسالتك أو مقترحك..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Audio Player Bar -->
+  <div class="audio-bar hidden" id="audioBar" role="region" aria-label="مشغل الصوتيات">
+    <div class="container audio-bar-inner">
+      <div class="audio-meta">
+        <strong id="playerTitle">عنوان الدرس</strong>
+        <span id="playerMeta">هاشم عبد الواحد</span>
+      </div>
+      <div class="audio-controls">
+        <button id="playPauseBtn" class="play-circle" type="button" aria-label="تشغيل أو إيقاف">▶</button>
+        <div class="progress-wrap">
+          <span id="currentTime">00:00</span>
+          <input type="range" id="seekBar" min="0" max="100" value="0" aria-label="شريط التقدم" />
+          <span id="durationTime">00:00</span>
+        </div>
+        <button id="speedBtn" class="speed-btn" type="button" title="سرعة التشغيل">1x</button>
+        <button id="closePlayerBtn" class="close-player" type="button" aria-label="إغلاق المشغل">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article Reader Modal -->
+  <div class="modal-overlay hidden" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="إغلاق">✕</button>
+      <span class="modal-category" id="modalCategory">تصنيف</span>
+      <h2 id="modalTitle">عنوان المقال</h2>
+      <div class="modal-meta" id="modalMeta">بقلم: هاشم عبد الواحد</div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Word (DOCX) Reader Modal -->
+  <div class="modal-overlay hidden" id="docxReaderModal" role="dialog" aria-modal="true" aria-labelledby="docxModalTitle">
+    <div class="modal-card docx-reader-card">
+      <button class="modal-close" id="closeDocxModalBtn" type="button" aria-label="إغلاق">✕</button>
+      <div class="docx-modal-header">
+        <span class="word-pill">
+          <svg class="word-icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="3" fill="#185abd"/>
+            <path d="M6.5 7.5h2.1l1.5 6.1 1.6-6.1h1.7l1.6 6.1 1.5-6.1h2l-2.4 9h-1.9l-1.6-5.8-1.6 5.8H9L6.5 7.5z" fill="#fff"/>
+          </svg>
+          قارئ ملفات Word
+        </span>
+        <div class="reader-toolbar">
+          <button type="button" class="btn-sm-outline" id="docxFontDec" title="تصغير الخط">A-</button>
+          <button type="button" class="btn-sm-outline" id="docxFontInc" title="تكبير الخط">A+</button>
+          <a id="docxDownloadLink" class="read-btn" href="#" download>تحميل الملف</a>
+        </div>
+      </div>
+      <h2 id="docxModalTitle">عنوان الكتاب</h2>
+      <div class="modal-meta" id="docxModalMeta">تأليف: هاشم عبد الواحد</div>
+      <div class="modal-body docx-reader-body" id="docxModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Supervisor Control Panel Modal -->
+  <div class="modal-overlay hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-card admin-modal-card">
+      <button class="modal-close" id="closeAdminModalBtn" type="button" aria-label="إغلاق">✕</button>
+      <span class="modal-category">لوحة التحكم الخاصة بالمشرف</span>
+      <h2 id="adminModalTitle">إدارة موقع منبر أهل السنة والجماعة</h2>
+      <p class="admin-subtitle">تحكّم كامل في الكتب، الدروس، المقالات، الفتاوى، إعدادات الموقع والمظهر (يتم الحفظ تلقائياً في متصفحك).</p>
+
+      <div class="admin-tabs" id="adminTabs" role="tablist">
+        <button class="admin-tab active" data-tab="books" type="button">إدارة الكتب</button>
+        <button class="admin-tab" data-tab="content" type="button">الدروس والمقالات والفتاوى</button>
+        <button class="admin-tab" data-tab="inbox" type="button">الأسئلة والرسائل</button>
+        <button class="admin-tab" data-tab="settings" type="button">إعدادات الموقع</button>
+      </div>
+
+      <!-- Tab 1: Books -->
+      <div class="admin-tab-panel" id="adminTabBooks">
+        <form id="adminAddBookForm" class="styled-form admin-form">
+          <h3>إضافة كتاب جديد للمكتبة</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admBookTitle">عنوان الكتاب</label>
+              <input type="text" id="admBookTitle" required placeholder="مثال: شرح الأصول الثلاثة" />
+            </div>
+            <div class="form-group">
+              <label for="admBookAuthor">المؤلف</label>
+              <input type="text" id="admBookAuthor" value="هاشم عبد الواحد" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admBookCat">التصنيف</label>
+              <select id="admBookCat">
+                <option value="aqeedah">العقيدة والمنهج</option>
+                <option value="fiqh">الفقه والأصول</option>
+                <option value="refutation">الردود والفكر</option>
+                <option value="history">التاريخ والحضارة</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="admBookFormat">الصيغة</label>
+              <select id="admBookFormat">
+                <option value="PDF">PDF</option>
+                <option value="DOCX">DOCX (Word)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admBookUrl">رابط الملف (Drive أو مسار محلي)</label>
+              <input type="text" id="admBookUrl" required placeholder="https://drive.google.com/..." />
+            </div>
+            <div class="form-group">
+              <label for="admBookSize">الحجم</label>
+              <input type="text" id="admBookSize" placeholder="مثال: 2.5 MB" value="1.5 MB" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="admBookDesc">وصف مختصر</label>
+            <textarea id="admBookDesc" rows="2" placeholder="نبذة عن الكتاب..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">+ إضافة الكتاب للمكتبة</button>
+        </form>
+
+        <div class="admin-list-wrap">
+          <h3>الكتب المدارة حالياً (<span id="admBookCount">0</span>)</h3>
+          <div id="adminBooksList" class="admin-list"></div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Lessons, Articles, Fatwas -->
+      <div class="admin-tab-panel hidden" id="adminTabContent">
+        <form id="adminAddLessonForm" class="styled-form admin-form">
+          <h3>إضافة درس أو خطبة جديدة</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admLessonTitle">عنوان الدرس</label>
+              <input type="text" id="admLessonTitle" required placeholder="عنوان الدرس أو الخطبة" />
+            </div>
+            <div class="form-group">
+              <label for="admLessonCat">التصنيف</label>
+              <select id="admLessonCat">
+                <option value="aqeedah">العقيدة</option>
+                <option value="fiqh">الفقه</option>
+                <option value="khutbah">خطب الجمعة</option>
+                <option value="tazkiyah">التزكية والأخلاق</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admLessonDuration">المدة</label>
+              <input type="text" id="admLessonDuration" value="35:00" />
+            </div>
+            <div class="form-group">
+              <label for="admLessonSummary">ملخص الدرس</label>
+              <input type="text" id="admLessonSummary" required placeholder="وصف موجز للدرس" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">+ إضافة الدرس</button>
+        </form>
+
+        <form id="adminAddArticleForm" class="styled-form admin-form">
+          <h3>إضافة مقال أو بحث جديد</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admArtTitle">عنوان المقال</label>
+              <input type="text" id="admArtTitle" required placeholder="عنوان المقال العلمي" />
+            </div>
+            <div class="form-group">
+              <label for="admArtCat">التصنيف</label>
+              <select id="admArtCat">
+                <option value="manhaj">المنهج</option>
+                <option value="seerah">السيرة</option>
+                <option value="society">الأسرة والمجتمع</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="admArtBody">نص المقال</label>
+            <textarea id="admArtBody" rows="3" required placeholder="اكتب نص المقال (كل سطر فقرة)..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">+ إضافة المقال</button>
+        </form>
+
+        <form id="adminAddFatwaForm" class="styled-form admin-form">
+          <h3>إضافة فتوى / سؤال وجواب</h3>
+          <div class="form-group">
+            <label for="admFatwaQ">السؤال</label>
+            <input type="text" id="admFatwaQ" required placeholder="نص السؤال الشرعي" />
+          </div>
+          <div class="form-group">
+            <label for="admFatwaA">الجواب</label>
+            <textarea id="admFatwaA" rows="2" required placeholder="نص الجواب المؤصل"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">+ إضافة الفتوى</button>
+        </form>
+      </div>
+
+      <!-- Tab 3: Inbox -->
+      <div class="admin-tab-panel hidden" id="adminTabInbox">
+        <h3>الأسئلة والرسائل الواردة من الزوار</h3>
+        <div id="adminInboxList" class="admin-list"></div>
+      </div>
+
+      <!-- Tab 4: Settings -->
+      <div class="admin-tab-panel hidden" id="adminTabSettings">
+        <form id="adminSettingsForm" class="styled-form admin-form">
+          <h3>إعدادات الهوية والبيانات</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admSiteTitle">اسم الموقع</label>
+              <input type="text" id="admSiteTitle" value="منبر أهل السنة والجماعة" />
+            </div>
+            <div class="form-group">
+              <label for="admSupervisor">اسم المشرف</label>
+              <input type="text" id="admSupervisor" value="هاشم عبد الواحد" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="admHeroDesc">وصف الواجهة الرئيسية</label>
+            <textarea id="admHeroDesc" rows="2"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="admEmail">البريد الإلكتروني</label>
+              <input type="email" id="admEmail" value="info@minbar-alsunnah.org" />
+            </div>
+            <div class="form-group">
+              <label for="admLiveTime">موعد البث المباشر</label>
+              <input type="text" id="admLiveTime" value="كل خميس بعد صلاة العشاء" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="admPin">الرمز السري لدخول المشرف</label>
+            <input type="text" id="admPin" value="2026" placeholder="الرمز السري" />
+          </div>
+          <button type="submit" class="btn btn-primary">حفظ الإعدادات</button>
+        </form>
+
+        <div class="admin-backup-actions">
+          <button type="button" id="adminExportBtn" class="btn-sm-outline">تصدير نسخة احتياطية (JSON)</button>
+          <button type="button" id="adminLogoutBtn" class="btn-sm-outline">🔒 خروج المشرف (إخفاء الزر)</button>
+          <button type="button" id="adminResetBtn" class="btn-sm-danger">استعادة الإعدادات الافتراضية</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Supervisor Auth Modal -->
+  <div class="modal-overlay hidden" id="supervisorAuthModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card" style="width:min(420px, 92vw)">
+      <button class="modal-close" id="closeAuthModalBtn" type="button" aria-label="إغلاق">✕</button>
+      <span class="modal-category">دخول خاص</span>
+      <h2 id="authModalTitle">تفعيل وضع المشرف</h2>
+      <p class="admin-subtitle">أدخل رمز المشرف السري لإظهار زر التحكم وإدارة الموقع.</p>
+      <form id="supervisorAuthForm" class="styled-form">
+        <div class="form-group">
+          <label for="supervisorPinInput">الرمز السري</label>
+          <input type="password" id="supervisorPinInput" required placeholder="أدخل الرمز السري" autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">دخول المشرف</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>منبر أهل السنة والجماعة</strong>
+        <p>إشراف: هاشم عبد الواحد — على منهاج النبوة وفهم سلف الأمة</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">الرئيسية</a>
+        <a href="#lessons">الدروس</a>
+        <a href="#articles">المقالات</a>
+        <a href="#fatwas">الفتاوى</a>
+        <a href="#library">المكتبة</a>
+      </div>
+      <p class="copyright">© <span id="yearSpan"></span> جميع الحقوق محفوظة — منبر أهل السنة والجماعة</p>
+    </div>
+  </footer>
+
+  <script src="books/docx-contents.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
